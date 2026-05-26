@@ -1,0 +1,99 @@
+# Dependências
+node_modules/
+.npm/
+.yarn/
+.pnp.*
+.yarn-integrity
+
+# Build e produção
+.next/
+out/
+build/
+dist/
+.vercel/
+
+# Arquivos de ambiente (sensíveis)
+.env
+.env.local
+.env*.local
+.env.production
+.env.development
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Cache e arquivos temporários
+.cache/
+.parcel-cache/
+.tsbuildinfo
+*.tsbuildinfo
+
+# IDE e editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Configurações do WhatsApp (wwebjs)
+.wwebjs_auth/
+.wwebjs_cache/
+*.wwebjs_auth
+
+# Arquivos de backup
+*.backup
+*.bak
+package.json.backup
+package-lock.json.backup
+
+# Docker (arquivos gerados localmente)
+docker-compose.override.yml
+*.dockerignore
+
+# PM2 (ecosystem.config.js pode ser versionado, mas logs não)
+.pm2/
+ecosystem.config.js.local
+
+# Documentação gerada (se não for fonte)
+docs/_build/
+docs/api/
+
+# Testes e cobertura
+coverage/
+.nyc_output/
+*.test.js
+*.spec.js
+
+# Arquivos específicos de exemplo (mantenha o .example, ignore os reais)
+.env.example
+*.example
+
+# QR Codes gerados localmente
+qrcode.html
+*.qrcode.png
+*.qrcode.html
+
+# Arquivos de build do Next.js
+next-env.d.ts
+.next
+
+# Arquivos de configuração pessoal
+.claude/
+CLAUDE.md
+.claude.md
+
+# Supabase (arquivos de migração locais podem ser versionados, mas pastas temporárias não)
+supabase/.temp/
+supabase/.branches/
+
+# Outros
+*.log
+*.pid
+*.seed
+*.pid.lock
